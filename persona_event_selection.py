@@ -11,7 +11,6 @@ _TRACE_TZ = ZoneInfo("Asia/Shanghai")
 
 _DROP_TERMS = (
     "小雨",
-    "池又雨",
     "宝宝",
     "宝贝",
     "老婆",

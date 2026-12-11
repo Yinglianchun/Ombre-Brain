@@ -2042,7 +2042,7 @@ migration_menu() {
   local choice
   while true; do
     line
-    printf '==== 池又雨二改版 Ombre 原版迁移 ====\n'
+    printf '==== 二改版 Ombre 原版迁移 ====\n'
     printf '1. 检查旧部署和迁移状态\n'
     printf '2. 备份当前部署 buckets/state\n'
     printf '3. 备份指定原版目录\n'
@@ -2303,7 +2303,7 @@ vector_menu() {
   local choice
   while true; do
     line
-    printf '==== 池又雨二改版 Ombre 向量库相关 ====\n'
+    printf '==== 二改版 Ombre 向量库相关 ====\n'
     printf '1. 补缺失向量\n'
     printf '2. 重建整个向量库\n'
     printf '3. 检查并删除孤儿向量\n'
@@ -2328,7 +2328,7 @@ main_menu() {
   local choice
   while true; do
     line
-    printf '==== 池又雨二改版 Ombre 一键部署脚本 ====\n'
+    printf '==== 二改版 Ombre 一键部署脚本 ====\n'
     printf '1. 首次部署\n'
     printf '2. 更新版本\n'
     printf '3. 错误排查\n'
